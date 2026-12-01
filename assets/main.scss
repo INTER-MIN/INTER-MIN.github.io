@@ -1,0 +1,64 @@
+---
+---
+
+// ----- Colors and width -----
+$content-width: 1000px;        // wider page, so two columns fit
+$brand-color: #5f7363;         // link color (dark green)
+$background-color: #fffdf9;    // light orange cream background
+
+@import "minima";
+
+// ----- Home page: photo left, text right -----
+.intro {
+  display: flex;
+  gap: 3rem;
+  align-items: flex-start;
+}
+
+.intro-photo {
+  flex: 0 0 300px;
+  width: 300px;
+  border-radius: 10px;
+}
+
+.intro-text {
+  flex: 1;
+  text-align: justify;
+}
+
+// On phones: photo on top, text below
+@media (max-width: 700px) {
+  .intro { flex-direction: column; }
+  .intro-photo { flex-basis: auto; width: 100%; max-width: 300px; }
+}
+
+// ----- Footer -----
+.footer-flex {
+  display: flex;
+  justify-content: space-between;   // text left, icons right
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+// Remove minima's invisible extra element
+.footer-flex::after {
+  display: none;
+}
+
+.footer-copy { margin: 0; }
+
+.footer-icons {
+  display: flex;
+  gap: 1.2rem;                      // space between icons
+}
+
+.footer-icons a {
+  color: $brand-color;
+  font-size: 1.4rem;
+}
+
+.footer-icons a:hover {
+  opacity: 0.7;
+  text-decoration: none;
+}
