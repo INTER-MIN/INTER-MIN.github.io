@@ -4,7 +4,7 @@ layout: default
 
 <div class="intro">
 
-<img class="intro-photo" src="{{ '/images/profile.jpg' | relative_url }}" alt="Julia Köbrich picture by Lucja Romanowska">
+<img class="intro-photo" src="{{ '/images/profile.jpg' | relative_url }}" alt="picture">
 
 <div class="intro-text" markdown="1">
 
